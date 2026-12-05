@@ -1,0 +1,42 @@
+[
+  {
+    "x": 20,
+    "y": 32,
+    "type": "Rumput"
+  },
+  {
+    "x": 21,
+    "y": 32,
+    "type": "Rumput"
+  },
+  {
+    "x": 21,
+    "y": 31,
+    "type": "Rumput"
+  },
+  {
+    "x": 21,
+    "y": 30,
+    "type": "Rumput"
+  },
+  {
+    "x": 21,
+    "y": 29,
+    "type": "Rumput"
+  },
+  {
+    "x": 23,
+    "y": 24,
+    "type": "Rumput"
+  },
+  {
+    "x": 18,
+    "y": 24,
+    "type": "Rumput"
+  },
+  {
+    "x": 45,
+    "y": 0,
+    "type": "Rumput"
+  }
+]
